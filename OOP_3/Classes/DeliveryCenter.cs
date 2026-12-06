@@ -56,11 +56,6 @@ namespace OOP_3.Classes
                             return shipment[i];
                     }
                 }
-                else
-                {
-                    return default;
-                }
-
                 return default;
             }
         }
