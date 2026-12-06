@@ -103,11 +103,11 @@ namespace OOP_3
                     Console.WriteLine("Invalid Description");
                 }
 
-                double weight;
+                decimal weight;
                 while (true)
                 {
                     Console.Write("Weight: ");
-                    if (double.TryParse(Console.ReadLine(), out weight) && weight > 0)
+                    if (decimal.TryParse(Console.ReadLine(), out weight) && weight > 0)
                         break;
                     Console.WriteLine("Invalid Weight");
                 }
@@ -196,12 +196,12 @@ namespace OOP_3
 
             #region Update Weight
             Console.WriteLine("  *Updating Weight for Standard Shipment*  \n");
-            double originWeight;
-            double NewWeight;
+            decimal originWeight;
+            decimal NewWeight;
             while (true)
             {
                 Console.Write("Enter original Weight: ");
-                bool isWeight = double.TryParse(Console.ReadLine(), out originWeight);
+                bool isWeight = decimal.TryParse(Console.ReadLine(), out originWeight);
                 if (standard?.Weight == originWeight && isWeight && originWeight > 0)
                     break;
                 else
@@ -210,7 +210,7 @@ namespace OOP_3
             while (true)
             {
                 Console.Write("Enter New Weight: ");
-                bool isWeight = double.TryParse(Console.ReadLine(), out NewWeight);
+                bool isWeight = decimal.TryParse(Console.ReadLine(), out NewWeight);
                 if (isWeight && NewWeight > 0)
                     break;
                 else

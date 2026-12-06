@@ -7,7 +7,7 @@ namespace OOP_3.Classes.Inheritance
 {
     internal class In_PriorityInternationalShipment:InternationalShipment
     {
-        public In_PriorityInternationalShipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination,
+        public In_PriorityInternationalShipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination,
             string destinationCountry, decimal customsFee) : base(trackingCode, description, weight, deliveryFee,destination,destinationCountry, customsFee)
         {
         }
