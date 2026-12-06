@@ -27,9 +27,9 @@ namespace OOP_3.Classes
         public Shipment(string trackingCode, string description, decimal  weight, decimal deliveryFee, DeliveryAddress destination)
         {
             TrackingCode = trackingCode;
-            Description = description;
-            Weight = weight;
-            DeliveryFee = deliveryFee;
+            Description = "Unknown";
+            Weight = 1;
+            DeliveryFee = 50;
             this.Destination = destination;
         }
         #endregion
@@ -44,7 +44,7 @@ namespace OOP_3.Classes
             set
             {
                 if (string.IsNullOrWhiteSpace(value))
-                    Console.WriteLine("Invalid Destination");
+                    Console.WriteLine("Invalid Description");
                 else
                     description = value;
             }
