@@ -9,7 +9,7 @@ namespace OOP_3.Classes.Inheritance
 {
     internal class StandardShipment:Shipment
     {
-        public StandardShipment(string trackingcode, string description, double weight, decimal deliveryFee, DeliveryAddress destination) 
+        public StandardShipment(string trackingcode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination) 
             :base(trackingcode, description, weight, deliveryFee, destination)
         {
 

@@ -11,7 +11,7 @@ namespace OOP_3.Classes.Inheritance
         private decimal customsFee;
 
 
-        public InternationalShipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination,
+        public InternationalShipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination,
             string destinationCountry,decimal customsFee):base(trackingCode,description,weight,deliveryFee,destination)
         {
             DestinationCountry = destinationCountry;

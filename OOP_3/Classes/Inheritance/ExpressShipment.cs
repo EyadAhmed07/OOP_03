@@ -10,7 +10,7 @@ namespace OOP_3.Classes.Inheritance
         private decimal extraFee;
 
 
-        public ExpressShipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination,decimal extraFee)
+        public ExpressShipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination,decimal extraFee)
             :base(trackingCode, description, weight, deliveryFee, destination)
         {
             ExtraFee= extraFee;
